@@ -1,0 +1,1 @@
+Use this github repository to submit English translations of *scholia* to the *Iliad* published by the HMT project.
