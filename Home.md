@@ -1,1 +1,3 @@
 Use this github repository to submit English translations of *scholia* to the *Iliad* published by the HMT project.
+
+To submit a translation, use the repository's [Issue tracker](https://github.com/homermultitext/scholia-english/issues) to create a new issue, and 
