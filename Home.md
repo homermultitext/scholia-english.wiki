@@ -11,3 +11,7 @@ To submit a translation, use the repository's [Issue tracker](https://github.com
 
 ![Template form](http://www.homermultitext.org/blank-xlation-template2.png)
 
+
+## Completed example
+
+![Completed form](http://www.homermultitext.org/completed-example.png)
