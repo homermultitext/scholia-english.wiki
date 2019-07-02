@@ -14,4 +14,6 @@ To submit a translation, use the repository's [Issue tracker](https://github.com
 
 ## Completed example
 
+In the following example, Casey Dué has substituted her github name as the single submitter of this translation.  The scholion has no lemma, so that space is left blank.
+
 ![Completed form](http://www.homermultitext.org/completed-example.png)
